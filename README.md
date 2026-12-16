@@ -1,2 +1,2 @@
 # cartpole-DQN
-Deep Q Networks for Cart-Pole problem. Written in December 2025.
+Deep Q Network for Cart-Pole problem. Written in December 2025.
